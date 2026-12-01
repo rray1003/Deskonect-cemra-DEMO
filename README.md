@@ -34,6 +34,10 @@
 
 ## 公開 DEMO：可重現的合成影像示範
 
+![Synthetic input and simplified color, mono and green processing — not webcam footage](demo/synthetic-preview.jpg)
+
+*合成測試圖縮小預覽；完整解析度可用下方指令重現。*
+
 公開程式 [demo/lowlight_demo.py](demo/lowlight_demo.py) 為獨立撰寫的簡化概念範例，展示 Gamma、CLAHE、空間降噪及色彩模式。生成的比較圖使用合成場景，**非攝影機實拍、非完整 Deskonect 演算法輸出，不證明跨網、實機畫質或即時效能**。
 
 ```powershell
