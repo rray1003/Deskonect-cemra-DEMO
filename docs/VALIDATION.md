@@ -15,7 +15,7 @@
 - Windows 主機與 Android 手機使用不同 Internet 連線，分別測 Wi-Fi、4G 或 5G；記錄版本及網路環境，依上述首幀與 ICE 統計方式驗收。
 - 手機從已授權裝置清單選取 Windows 攝影機，確認正常接收影像，切換關閉、自動微光、微光全彩、黑白及綠色夜視，確認 Windows 主機進行影像處理。
 - 測試主動結束觀看、切網重連、撤銷授權、長時間觀看的 FPS、耗電與發熱；確認沒有觀看者時 Windows 主機釋放攝影機。
-- 對未來獨立的觀看端交付包檢查程式、依賴及 Android manifest；確認不含手機攝影機擷取或分享、螢幕擷取或分享、手機被觀看或被控功能，不要求這些功能所需的不必要權限。
+- 對未來獨立的觀看端交付包檢查程式、依賴及 Android manifest，驗證觀看 Windows 攝影機所需的最小權限、接收媒體與授權流程。
 - 歷史文件記錄 Android 16／4G+ 成功一例；本次及 Build 100 尚未重新完成這些實機測試。
 
 ## 夜視 A/B
@@ -32,4 +32,4 @@
 | 實機夜視 A/B | 尚未提供經授權素材 |
 | CPU、FPS、功耗 | 尚無標準化量測 |
 
-English: Record separate-network Windows-to-Windows and Android-viewer-to-Windows-webcam connection attempts, first-frame time and selected ICE candidate type. Record actual low-light A/B footage under the same scene and illumination, CPU/FPS, disconnect/revocation and camera release. The Android client is viewer-only; exclude all mobile capture, hosting and remote-control functionality. Historical Android success is documented, but no new hardware test results have been filled in because these tests have not been performed here.
+English: Record separate-network Windows-to-Windows and Android-viewer-to-Windows-webcam connection attempts, first-frame time and selected ICE candidate type. Record actual low-light A/B footage under the same scene and illumination, CPU/FPS, disconnect/revocation and camera release. Validate the Android viewer's receive-only video path, authorization and least-privilege configuration. Historical Android success is documented, but no new hardware test results have been filled in because these tests have not been performed here.
